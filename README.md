@@ -7,7 +7,7 @@
 <br />
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40mmtz0110-18181B?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mmtz0110)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%40Agnaya Mumtazul-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agnaya-mumtazul-b0925a305?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%40Agnaya Mumtazul-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agnaya-mumtazul)
 [![Discord](https://img.shields.io/badge/Discord-%40username-18181B?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
 
 </div>
